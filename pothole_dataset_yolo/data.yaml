@@ -1,0 +1,10 @@
+# Dataset configuration for YOLO
+path: c:\Users\PC\Desktop\yolo\pothole_dataset_yolo  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: val/images  # val images (relative to 'path')
+
+# Classes
+names:
+  0: pothole
+  1: cracks
+  2: open_manhole
